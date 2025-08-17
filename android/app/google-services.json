@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "559159765888",
+    "project_id": "aireplicaapp-330d7",
+    "storage_bucket": "aireplicaapp-330d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559159765888:android:b97d03fd3c1c0cc1c8af65",
+        "android_client_info": {
+          "package_name": "com.example.ai_replica_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZNcDB0wQE_jU1qaQsryQHOE4Ngcxp1Oc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
